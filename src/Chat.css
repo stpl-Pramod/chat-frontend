@@ -1,0 +1,117 @@
+/* Card layout */
+.chat-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* Header */
+.chat-header {
+  border-bottom: 1px solid #eef2f7;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* Chat log / messages area */
+.chat-log {
+  background: #fbfdff;
+  border-radius: 8px;
+  padding: 12px;
+  height: 16rem; /* ~64 */
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* Individual entries */
+.chat-entry {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 16px;
+  max-width: 78%;
+  margin-bottom: 8px;
+  clear: both;
+  word-break: break-word;
+  line-height: 1.3;
+}
+
+/* User messages (right) */
+.chat-entry.you {
+  background: #e0f2fe;
+  color: #075985;
+  float: right;
+  border-bottom-right-radius: 4px;
+}
+
+/* AI messages (left) */
+.chat-entry.ai {
+  background: #eef2ff;
+  color: #3730a3;
+  float: left;
+  border-bottom-left-radius: 4px;
+}
+
+/* Input field */
+.chat-input {
+  border-radius: 8px;
+  outline: none;
+}
+.chat-input:focus {
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.08);
+}
+
+/* Send button */
+.send-button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+.send-button:hover {
+  background: #1e40af;
+}
+
+.typing-dots {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.typing-dots span {
+  width: 10px;
+  height: 10px;
+  background-color: #4B5563;
+  border-radius: 50%;
+  display: inline-block;
+  animation: bounce 0.6s infinite;
+}
+
+.typing-dots span:nth-child(1) { animation-delay: 0s; }
+.typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+.typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Optional message bubble shadow */
+.message-bubble {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.parent-position{
+    position: relative;
+
+}
+.position-btn {
+  position: absolute;
+      right: 1rem;
+      top:1rem
+
+}
+.bg-purple{
+  background-color: #7e22ce;
+}
